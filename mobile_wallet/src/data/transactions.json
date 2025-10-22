@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "type": "Payment",
+    "amount": 14.06,
+    "transactionName": "Apple",
+    "transactionDescription": "Pending - Card Number Used",
+    "date": "2025-10-20T10:00:00Z",
+    "pending": true,
+    "authorizedUser": "Diana"
+  },
+  {
+    "id": 2,
+    "type": "Payment",
+    "amount": 174.0,
+    "transactionName": "Payment",
+    "transactionDescription": "From JPMorgan Chase Bank",
+    "date": "2025-10-18T12:00:00Z"
+  },
+  {
+    "id": 3,
+    "type": "Credit",
+    "amount": -3.24,
+    "transactionName": "Apple",
+    "transactionDescription": "Card Number Used",
+    "date": "2025-10-17T09:00:00Z"
+  },
+  {
+    "id": 4,
+    "type": "Payment",
+    "amount": 99.71,
+    "transactionName": "Payment",
+    "transactionDescription": "From JPMorgan Chase Bank",
+    "date": "2025-10-15T10:30:00Z"
+  },
+  {
+    "id": 5,
+    "type": "Payment",
+    "amount": 73.58,
+    "transactionName": "Target",
+    "transactionDescription": "Cedar Park, TX",
+    "date": "2025-10-14T11:00:00Z"
+  }
+]
