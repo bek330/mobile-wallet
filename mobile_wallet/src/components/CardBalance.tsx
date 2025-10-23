@@ -1,18 +1,11 @@
 import React from "react";
 
 const CardBalance: React.FC = () => {
-  const maxLimit = 1500;
-  const seed = 12345;
-  const rnd = (seed * 9301 + 49297) % 233280;
-  const cardBalance = Math.floor((rnd / 233280) * 900) + 50;
-  const available = maxLimit - cardBalance;
-
   return (
-    <div className="bg-white rounded-2xl shadow p-4 mb-3">
-      <div className="text-gray-700 text-sm">Card Balance</div>
-      <div className="text-2xl font-bold">${cardBalance.toFixed(2)}</div>
-      <div className="text-xs text-gray-500">${available.toFixed(2)} Available</div>
-      <div className="mt-2 text-green-600 text-sm">You’ve paid your balance.</div>
+    <div className="bg-white rounded-2xl p-5 border border-gray-200 shadow-sm">
+      <h3 className="text-gray-500 text-sm font-medium mb-1">Card Balance</h3>
+      <p className="text-2xl font-semibold text-gray-900">$17.30</p>
+      <p className="text-sm text-gray-500">$1,482.70 Available</p>
     </div>
   );
 };
